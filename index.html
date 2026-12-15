@@ -10,6 +10,31 @@
     <script src="public/main.js"></script>
   </head>
   <body>
+    <header class="site-header">
+      <h1>School staff portal</h1>
+      <details class="staff-profile">
+        <summary aria-label="View employee profile">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+            <circle cx="9" cy="7" r="3" />
+            <path d="M2 21v-3a7 7 0 0 1 14 0v3M16 4a3 3 0 0 1 0 6M22 21v-3a7 7 0 0 0-4-6" />
+          </svg>
+        </summary>
+        <section class="profile-menu" aria-labelledby="profile-heading">
+          <h2 id="profile-heading">Employee profile</h2>
+          <p>Mock employee data for profile validation</p>
+          <dl>
+            <dt>First Name</dt>
+            <dd>Alex</dd>
+            <dt>Last Name</dt>
+            <dd>Morgan</dd>
+            <dt>Email</dt>
+            <dd><a href="mailto:alex.morgan@example.com">alex.morgan@example.com</a></dd>
+            <dt>Employee category</dt>
+            <dd>Teaching staff</dd>
+          </dl>
+        </section>
+      </details>
+    </header>
     <div id="app">
       <div>
         <h2 id="turn">It's <span id="player"></span>'s turn!</h2>
