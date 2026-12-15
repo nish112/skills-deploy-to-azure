@@ -1,5 +1,117 @@
+:root {
+  --school-red: #800020;
+  --school-red-dark: #580016;
+  --school-red-light: #f7e8ec;
+}
+
+body {
+  margin: 0;
+  color: var(--school-red-dark);
+  background: #fffafb;
+  font-family: Arial, sans-serif;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  color: white;
+  background: var(--school-red);
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.staff-profile {
+  position: relative;
+}
+
+.staff-profile summary {
+  display: flex;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.staff-profile summary::-webkit-details-marker {
+  display: none;
+}
+
+.staff-profile summary:hover,
+.staff-profile[open] summary {
+  background: var(--school-red-dark);
+}
+
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+
+.staff-profile:hover::details-content {
+  content-visibility: visible;
+}
+
+.profile-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  z-index: 1;
+  box-sizing: border-box;
+  width: min(20rem, calc(100vw - 2rem));
+  padding: 1rem;
+  color: var(--school-red-dark);
+  background: white;
+  border: 2px solid var(--school-red);
+  border-radius: 0.25rem;
+  box-shadow: 0 4px 12px #58001633;
+  overflow-wrap: anywhere;
+}
+
+.staff-profile:hover .profile-menu,
+.staff-profile[open] .profile-menu {
+  display: block;
+}
+
+.profile-menu h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.profile-menu dt {
+  font-weight: bold;
+}
+
+.profile-menu dd {
+  margin: 0.25rem 0 0.75rem;
+}
+
+a {
+  color: var(--school-red);
+}
+
+button {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--school-red-dark);
+  border-radius: 0.25rem;
+  color: white;
+  background: var(--school-red);
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--school-red-dark);
+}
+
 #game {
   display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
 }
 
 #tictactoe {
@@ -14,11 +126,11 @@
   text-align: center;
 
   font-size: 4em;
-  border: thin solid black;
+  border: thin solid var(--school-red);
 }
 
 #tictactoe td:hover {
-  background: #cccccc;
+  background: var(--school-red-light);
 }
 
 #tictactoe tr {
@@ -40,7 +152,7 @@
 }
 
 #score th {
-  border-bottom: thin solid black;
+  border-bottom: thin solid var(--school-red);
 }
 
 #score h2 {
@@ -49,5 +161,5 @@
 
 #app {
   margin: auto;
-  width: 60%;
+  width: min(60rem, calc(100% - 2rem));
 }
